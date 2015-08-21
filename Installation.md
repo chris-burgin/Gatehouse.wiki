@@ -54,3 +54,7 @@ Connect your [Relay](http://www.amazon.com/SainSmart-4-CH-4-Channel-Relay-Module
 This part is fairly simple. Your opener should have a hot wire that when connected to neutral wire will trigger the door to open. I recommend taking a spare piece of wire that is shielded and try connecting the two wired together to test if you have found the correct pair.
 
 When you hit the toggle button in the application the relay that is connected to GPIO 4 will be connected and trigger the two wires will be connected, opening the door.
+
+
+#### Port Forwarding
+At this point simply forward port 4000 to the world and your ready to go!
