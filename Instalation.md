@@ -1,4 +1,3 @@
-## Installation
 #### Dependencies
 - Flask ``` $ pip install flask ```
 - SQLAlchemy ``` $ pip install Flask-SQLAlchemy  ```
