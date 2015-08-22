@@ -1,3 +1,5 @@
+I will be expanding this very soon to include detailed instructions of the physical device and to include start to finish details on setting up your raspberry pi. 
+
 #### Dependencies
 - Flask ``` $ pip install flask ```
 - SQLAlchemy ``` $ pip install Flask-SQLAlchemy  ```
@@ -59,4 +61,21 @@ When you hit the toggle button in the application the relay that is connected to
 
 
 #### Port Forwarding
-At this point simply forward port 4000 to the world and your ready to go!
+At this point simply forward port 4000 to the world in your router admin and your ready to go!
+
+
+#### Keeping Your Application Running After Closing Terminal
+We can use screens to keep our application running even after we exit out of terminal.
+
+Install Screen
+``` $ sudo apt-get install screen ```
+
+After this is installed type
+
+``` $ screen ```
+
+This will open a screen with lots of text, just press enter. Now it will look like you are back in terminal, but your not. You are currently in a screen. Navigate to your pigarage application folder and start the application using 
+
+``` $ sudo python server.py ```
+
+After this press ``` control + A ``` followed by ``` control + D ```. This will close your screen, but if  you navigate to your server address you will notice its still running. If it is your safe to close your terminal window. To get back to screen simply connect to your pi and type ``` screen ```. This will take you back to where you server is running. 
