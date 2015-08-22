@@ -47,11 +47,11 @@ After changing this information restart your application and check to make sure 
 
 
 ##### Server Port
-Next we want to change what port our application is listening too. At the bottom of the server.py file find the line that says.
+Next we want to change what IP our application is listening too. In modules/settings.py file find the line that says.
 
-    app.run(host='127.0.0.1')
+    ``` IP = "127.0.0.1 ```
 
-Change the IP address to that of the local ip of your computer. If you now restart your server you can access your server at the following.
+Change the IP address to that of the local ip of your computer. If you now start your server you can access your server at the following.
 
     yourserverslocalip:4000/
 
