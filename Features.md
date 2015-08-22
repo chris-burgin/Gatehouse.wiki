@@ -1,4 +1,3 @@
-## Key Features
 #### Multiple Users
 One of the key features of PIGARAGE is the ability to have multiple users with
 a varying level of control. Below are the different types of users available:
