@@ -1,11 +1,17 @@
 I will be expanding this very soon to include detailed instructions of the physical device and to include start to finish details on setting up your raspberry pi. 
 
 #### Dependencies
+###### Software
 - Flask ``` $ pip install flask ```
 - SQLAlchemy ``` $ pip install Flask-SQLAlchemy  ```
 - PyCrypto ``` $ pip install PyCrypto ```
 - GPiO ``` $ sudo apt-get install rpi.gpio ```
 - Python 2.7
+
+###### Hardware
+- Raspberry Pi (preferable model b+ and above) (functioning with wifi dongle)
+- [Relay](http://www.amazon.com/SainSmart-4-CH-4-Channel-Relay-Module/dp/B0057OC5O8/ref=pd_sim_422_3?ie=UTF8&refRID=0W5N4BWDCDYXT46VJ0D5), the video in the connecting your pi section will explain other needs such as wired to connect your relay and pi. 
+- Spare wire (I used spare think speaker wire)
 
 You may need to run the above commands as sudo user.
 #### Clone
@@ -14,11 +20,11 @@ You may need to run the above commands as sudo user.
 
 #### Start application
 To start this application you can do one of the following.
-- ``` $ python server.py ```
+- ``` $ sudo python server.py ```
 
 or you can run
 
-- ``` $ npm start ```
+- ``` $ sudo npm start ```
 
 if you have node installed. The nice thing about using npm start is that if there is an error in your application it will restart as soon as the error is resolved.
 
@@ -51,13 +57,16 @@ Change the IP address to that of the local ip of your computer. If you now resta
 
 
 #### Connecting your PI
-Connect your [Relay](http://www.amazon.com/SainSmart-4-CH-4-Channel-Relay-Module/dp/B0057OC5O8/ref=pd_sim_422_3?ie=UTF8&refRID=0W5N4BWDCDYXT46VJ0D5) to the raspberry pi GPIO 4. Checkout [this](http://www.hobbytronics.co.uk/image/data/tutorial/raspberry-pi/gpio-pinout.jpg) chart to figure out which pin is GPIO 4.
+``` Both this step and the next step talk about relays under the assumption that you already understand how they work. This guy (skiwithpete) provides a great instructional video on how relays work. ```
+
+Connect your [Relay](http://www.amazon.com/SainSmart-4-CH-4-Channel-Relay-Module/dp/B0057OC5O8/ref=pd_sim_422_3?ie=UTF8&refRID=0W5N4BWDCDYXT46VJ0D5) to the raspberry pi using GPIO pin 4. Checkout [this](http://www.hobbytronics.co.uk/image/data/tutorial/raspberry-pi/gpio-pinout.jpg) chart to figure out which pin is GPIO 4. ``` Note: You want the pin specifically labeled 'GPIO 4'. This chart is for raspberry pi's models B+ and up.
+
 
 
 #### Connect to your garage door
-This part is fairly simple. Your opener should have a hot wire that when connected to neutral wire will trigger the door to open. I recommend taking a spare piece of wire that is shielded and try connecting the two wired together to test if you have found the correct pair.
+This part is fairly simple. Your opener should have a hot wire that when connected to neutral wire will trigger the door to open. I recommend taking a spare piece of wire that is shielded for your protection and trying connecting the two wired together to test if you have found the correct pair.
 
-When you hit the toggle button in the application the relay that is connected to GPIO 4 will be connected and trigger the two wires will be connected, opening the door.
+When you hit the toggle button in the application the relay that is connected to GPIO 4 will trigger and the two wires will be connected for a brief moment, toggling the garage door.
 
 
 #### Port Forwarding
