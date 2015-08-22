@@ -2,6 +2,7 @@
 - Flask ``` $ pip install flask ```
 - SQLAlchemy ``` $ pip install Flask-SQLAlchemy  ```
 - PyCrypto ``` $ pip install PyCrypto ```
+- GPiO ``` $ sudo apt-get install rpi.gpio ```
 - Python 2.7
 
 You may need to run the above commands as sudo user.
