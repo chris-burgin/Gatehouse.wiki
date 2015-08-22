@@ -28,32 +28,23 @@ or you can run
 
 if you have node installed. The nice thing about using npm start is that if there is an error in your application it will restart as soon as the error is resolved.
 
-If all has worked correctly you should be able to navigate to localhost:4000/ and login using the following
+If all has worked correctly you should be able to navigate to localhost:4000/ and login using the following master information:
 
     username: admin
     password: default
 
-
-#### Customizing
-##### Master Login
-There are several things that need to be done to secure this application. The first is to change the master username and password. This username and password can never be added or removed and does not show up in the user list.
-
-Open "server.py" and change the following information to be your master username and password. Its very important that you do this, if not your application will be vulnerable.
-
-    USERNAME = 'admin'
-    PASSWORD = 'default'
-
-After changing this information restart your application and check to make sure that your new login information works.
+We will change this information in the next step.
 
 
-##### Server Port
-Next we want to change what IP our application is listening too. In modules/settings.py file find the line that says.
+#### Setup Script
+This step will change the local IP to that of your computer and allow you to set a custom master username and password. To run the setup script execute the following in the root directory of pigarage.
 
-    ``` IP = "127.0.0.1 ```
+``` $ python setup.py ```
 
-Change the IP address to that of the local ip of your computer. If you now start your server you can access your server at the following.
 
-    yourserverslocalip:4000/
+You can now start your server and access your server at the following address.
+
+``` yourserverslocalip:4000/ ```
 
 
 #### Connecting your PI
