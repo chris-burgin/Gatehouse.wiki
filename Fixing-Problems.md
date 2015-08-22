@@ -19,4 +19,4 @@ This will open a screen with lots of text, just press enter. Now it will look li
 
 ``` $ sudo python server.py ```
 
-After this press control + A followed by control + D. This will close your screen, but if you navigate to your server address you will notice its still running. If it is your safe to close your terminal window. To get back to screen simply connect to your pi and type screen. This will take you back to where you server is running.
+After this press ``` control + A ``` followed by ``` control + D. ``` This will close your screen, but if you navigate to your server address you will notice its still running. If it is your safe to close your terminal window. To get back to screen simply connect to your pi and type screen. This will take you back to where you server is running.
