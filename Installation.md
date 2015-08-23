@@ -48,9 +48,9 @@ You can now start your server and access your server at the following address.
 
 
 #### Connecting your PI
-``` Both this step and the next step talk about relays under the assumption that you already understand how they work. This guy (skiwithpete) provides a great instructional video on how relays work. ```
+``` Both this step and the next step talk about relays under the assumption that you already understand how they work. [This guy](https://www.youtube.com/watch?v=oaf_zQcrg7g) (skiwithpete) provides a great instructional video on how relays work. ```
 
-Connect your [Relay](http://www.amazon.com/SainSmart-4-CH-4-Channel-Relay-Module/dp/B0057OC5O8/ref=pd_sim_422_3?ie=UTF8&refRID=0W5N4BWDCDYXT46VJ0D5) to the raspberry pi using GPIO pin 4. Checkout [this](http://www.hobbytronics.co.uk/image/data/tutorial/raspberry-pi/gpio-pinout.jpg) chart to figure out which pin is GPIO 4. ``` Note: You want the pin specifically labeled 'GPIO 4'. This chart is for raspberry pi's models B+ and up.
+Connect your [Relay](http://www.amazon.com/SainSmart-4-CH-4-Channel-Relay-Module/dp/B0057OC5O8/ref=pd_sim_422_3?ie=UTF8&refRID=0W5N4BWDCDYXT46VJ0D5) to the raspberry pi using GPIO pin 4. Checkout [this](http://www.hobbytronics.co.uk/image/data/tutorial/raspberry-pi/gpio-pinout.jpg) chart to figure out which pin is GPIO 4. ``` Note: You want the pin specifically labeled 'GPIO 4'. This chart is for raspberry pi's models B+ and up. ```
 
 
 
