@@ -10,8 +10,8 @@ I will be expanding this very soon to include detailed instructions of the physi
 
 ###### Hardware
 - Raspberry Pi (preferable model b+ and above) (functioning with wifi dongle)
-- [Relay](http://www.amazon.com/SainSmart-4-CH-4-Channel-Relay-Module/dp/B0057OC5O8/ref=pd_sim_422_3?ie=UTF8&refRID=0W5N4BWDCDYXT46VJ0D5), the video in the connecting your pi section will explain other needs such as wired to connect your relay and pi. 
-- Spare wire (I used spare think speaker wire)
+- [Relay](http://www.amazon.com/SainSmart-4-CH-4-Channel-Relay-Module/dp/B0057OC5O8/ref=pd_sim_422_3?ie=UTF8&refRID=0W5N4BWDCDYXT46VJ0D5), the video in the connecting your pi section will explain other needs such as connecting your relay and pi together.
+- Spare wire (I used low gauge spare speaker wire)
 
 You may need to run the above commands as sudo user.
 #### Clone
